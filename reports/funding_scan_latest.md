@@ -3,7 +3,7 @@
 Mode: **research and paper candidates only; no orders are sent.**
 
 Coin: `BTC` | overlapping hourly observations: `2160` | scored: `2089`
-Latest spread: `-0.00000616` | z-score: `0.10`
+Latest spread: `-0.00000888` | z-score: `-0.09`
 
 ## Outcome
 ```json
